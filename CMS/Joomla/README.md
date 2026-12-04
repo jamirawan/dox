@@ -14,3 +14,4 @@ I used Joomla quite a bit since 2010 for my client's website as it was the first
 
 Visit [their website](https://www.joomla.org/) to learn the platform.
 
+Haven't used Joomla for a while and now overtaken by headless Storyblok or Wordpress or Drupal.
